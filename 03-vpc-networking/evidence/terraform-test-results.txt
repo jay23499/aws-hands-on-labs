@@ -1,0 +1,9 @@
+tests/network.tftest.hcl... in progress
+  run "vpc_configuration"... pass
+  run "subnet_configuration"... pass
+  run "routing_configuration"... pass
+  run "security_configuration"... pass
+tests/network.tftest.hcl... tearing down
+tests/network.tftest.hcl... pass
+
+Success! 4 passed, 0 failed.

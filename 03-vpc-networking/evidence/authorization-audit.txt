@@ -1,0 +1,34 @@
+AWS VPC NETWORKING AUTHORIZATION AUDIT
+
+Region: us-east-1
+
+AUTHENTICATION
+AWS STS: PASS
+
+OPERATIONS TESTED
+ec2:DescribeVpcs: DENIED
+ec2:DescribeSubnets: DENIED
+ec2:DescribeRouteTables: DENIED
+
+ERROR
+UnauthorizedOperation
+
+ROOT CAUSE
+Explicit deny in an AWS Organizations
+Service Control Policy (SCP).
+
+IMPACT
+Unable to inspect live VPC networking resources.
+
+RECOMMENDED RESOLUTION
+Request an authorized organization administrator
+to review the applicable SCP restrictions.
+
+ALTERNATIVE
+Continue with local Terraform validation
+and mocked infrastructure testing.
+
+SECURITY
+No permissions were modified.
+No live AWS infrastructure was created.
+Sensitive identifiers excluded from evidence.
