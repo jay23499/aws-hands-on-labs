@@ -1,0 +1,26 @@
+# AWS credentials and secrets
+.aws/
+.env
+.env.*
+*.pem
+*.key
+
+# Terraform
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfplan
+crash.log
+
+# Python
+.venv*/
+__pycache__/
+.pytest_cache/
+
+# Local data
+*.db
+*.log
+backups/
+
+# macOS
+.DS_Store
