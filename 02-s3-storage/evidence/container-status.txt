@@ -1,0 +1,2 @@
+NAME                 IMAGE                         COMMAND                  SERVICE      CREATED          STATUS                    PORTS
+portfolio-s3-local   localstack/localstack:4.0.3   "docker-entrypoint.sh"   localstack   26 minutes ago   Up 26 minutes (healthy)   127.0.0.1:4566->4566/tcp

@@ -1,0 +1,1 @@
+0d386e6298c00f247c4d285846ed3f2a0e04681afe321b8ea254bb62815cdb74  02-s3-storage/test-data/sample.txt

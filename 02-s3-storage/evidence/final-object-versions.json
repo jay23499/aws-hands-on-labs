@@ -1,0 +1,45 @@
+{
+    "Versions": [
+        {
+            "ETag": "\"f6e94f405b0511e6bd95def4ac20fb5d\"",
+            "Size": 41,
+            "StorageClass": "STANDARD",
+            "Key": "sample.txt",
+            "VersionId": "F0zJNsETNaJ2Km8icW_4v0d.v1n.uflw",
+            "IsLatest": true,
+            "LastModified": "2026-12-22T04:17:08+00:00",
+            "Owner": {
+                "DisplayName": "webfile",
+                "ID": "75aa57f09aa0c8caeab4f8c24e99d10f8e7faeebf76c078efc7c6caea54ba06a"
+            }
+        },
+        {
+            "ETag": "\"cf2cec1e42a7fccfb5d2cfb56b654c6b\"",
+            "Size": 41,
+            "StorageClass": "STANDARD",
+            "Key": "sample.txt",
+            "VersionId": "SJLXJbq7IRqisBTrqoqivUOFZNgHr31v",
+            "IsLatest": false,
+            "LastModified": "2026-12-22T04:15:43+00:00",
+            "Owner": {
+                "DisplayName": "webfile",
+                "ID": "75aa57f09aa0c8caeab4f8c24e99d10f8e7faeebf76c078efc7c6caea54ba06a"
+            }
+        },
+        {
+            "ETag": "\"cf2cec1e42a7fccfb5d2cfb56b654c6b\"",
+            "Size": 41,
+            "StorageClass": "STANDARD",
+            "Key": "sample.txt",
+            "VersionId": "null",
+            "IsLatest": false,
+            "LastModified": "2026-12-22T04:06:21+00:00",
+            "Owner": {
+                "DisplayName": "webfile",
+                "ID": "75aa57f09aa0c8caeab4f8c24e99d10f8e7faeebf76c078efc7c6caea54ba06a"
+            }
+        }
+    ],
+    "RequestCharged": null,
+    "Prefix": ""
+}

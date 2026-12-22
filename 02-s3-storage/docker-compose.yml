@@ -1,0 +1,9 @@
+services:
+  localstack:
+    image: localstack/localstack:4.0.3
+    container_name: portfolio-s3-local
+    ports:
+      - "127.0.0.1:4566:4566"
+    environment:
+      SERVICES: s3
+      DEBUG: "0"
