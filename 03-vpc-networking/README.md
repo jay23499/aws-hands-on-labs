@@ -177,3 +177,20 @@ No live resources from this lab require cleanup.
 Successfully designed and locally validated a two-tier
 AWS networking architecture with four passing automated
 tests and 16 successful assertions.
+## Visual Evidence
+
+### VPC Architecture
+
+![Proposed VPC Architecture](evidence/vpc-architecture.png)
+
+### Automated Terraform Testing
+
+![Four Terraform Tests Passed](evidence/terraform-tests-passed.png)
+
+### VS Code Quality Verification
+
+![Zero Workspace Problems](evidence/vscode-zero-problems.png)
+
+### GitHub Publication
+
+![Successful GitHub Publication](evidence/github-push-success.png)
