@@ -177,6 +177,7 @@ No live resources from this lab require cleanup.
 Successfully designed and locally validated a two-tier
 AWS networking architecture with four passing automated
 tests and 16 successful assertions.
+
 ## Visual Evidence
 
 ### VPC Architecture
