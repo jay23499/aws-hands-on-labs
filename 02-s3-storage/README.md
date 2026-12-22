@@ -1,14 +1,17 @@
 # Lab 02 - AWS S3 Storage, Security and Recovery
 
 ## Author
+
 Jerry Williams | Cloud Engineering Portfolio
 
 ## Project Objective
+
 Demonstrate AWS storage administration, security
 auditing, data protection, disaster recovery,
 and storage lifecycle management.
 
 ## Technologies
+
 - Amazon S3
 - AWS CLI and STS
 - Docker and Docker Compose
@@ -36,6 +39,7 @@ flowchart TD
 ```
 
 ## Live AWS Security Audit
+
 - Verified AWS authentication.
 - Inspected one existing S3 bucket.
 - Confirmed region us-east-2.
@@ -45,6 +49,7 @@ flowchart TD
 - Recommended versioning for recovery workloads.
 
 ## Local S3 Implementation
+
 - Deployed LocalStack using Docker Compose.
 - Restricted access to localhost port 4566.
 - Created a simulated S3 bucket.
@@ -59,7 +64,7 @@ flowchart TD
 ## Test Results
 
 | Test | Result |
-|---|---|
+| --- | --- |
 | AWS authentication | PASS |
 | Security audit | PASS |
 | Encryption inspection | PASS |
@@ -75,17 +80,21 @@ flowchart TD
 ## Troubleshooting
 
 ### Problem
+
 Docker CLI could not connect to the Docker daemon.
 
 ### Resolution
+
 Started Docker Desktop and verified the Docker
 server version before deploying LocalStack.
 
 ### Outcome
+
 LocalStack started successfully and passed
 its health check.
 
 ## Security Best Practices
+
 - Follow least-privilege principles.
 - Avoid hardcoded production credentials.
 - Block unintended public access.
@@ -95,6 +104,7 @@ its health check.
 - Separate live infrastructure from local testing.
 
 ## Evidence
+
 - [Security Audit](evidence/security-audit.txt)
 - [Container Status](evidence/container-status.txt)
 - [Transfer Checksums](evidence/transfer-checksums.txt)
@@ -105,15 +115,18 @@ its health check.
 - [Lifecycle Verification](evidence/lifecycle-verification.json)
 
 ## Cost and Cleanup
+
 Live AWS operations were read-only.
 All storage modifications occurred locally.
 No new live AWS infrastructure was provisioned.
 The LocalStack container was stopped successfully.
 
 ## Limitations
+
 LocalStack simulates AWS S3 functionality.
 Actual automatic expiration was not tested.
 Persistent container storage was not configured.
 
 ## Project Status
+
 Technical implementation and validation completed.
