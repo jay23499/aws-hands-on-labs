@@ -1,0 +1,9 @@
+-------------------------------------
+|       SimulateCustomPolicy        |
++------------------+----------------+
+|      Action      |   Decision     |
++------------------+----------------+
+|  s3:GetObject    |  allowed       |
+|  s3:PutObject    |  implicitDeny  |
+|  s3:DeleteObject |  implicitDeny  |
++------------------+----------------+
