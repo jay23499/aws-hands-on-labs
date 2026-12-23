@@ -1,0 +1,10 @@
+tests/compute.tftest.hcl... in progress
+  run "network_configuration"... pass
+  run "compute_configuration"... pass
+  run "storage_configuration"... pass
+  run "metadata_security"... pass
+  run "security_group_configuration"... pass
+tests/compute.tftest.hcl... tearing down
+tests/compute.tftest.hcl... pass
+
+Success! 5 passed, 0 failed.

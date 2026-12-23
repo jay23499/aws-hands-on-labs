@@ -1,0 +1,26 @@
+AWS EC2 AUTHORIZATION AUDIT
+
+Date: December 23, 2026
+Region: us-east-1
+
+AUTHENTICATION
+AWS STS: PASS
+
+OPERATION TESTED
+ec2:DescribeInstances: DENIED
+
+ERROR
+UnauthorizedOperation
+
+ROOT CAUSE
+Explicit deny in an AWS Organizations
+Service Control Policy (SCP).
+
+RESOLUTION
+Continue with local Terraform validation
+and mocked provider testing.
+
+SECURITY AND COST
+No AWS permissions were modified.
+No live EC2 infrastructure was provisioned.
+Sensitive account identifiers were excluded.
