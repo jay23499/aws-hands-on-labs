@@ -1,0 +1,12 @@
+LAB 05 - DISASTER RECOVERY SIMULATION
+=============================================
+PASS: Original data created
+PASS: Backup created and verified
+PASS: Data loss simulated
+PASS: Data restored from backup
+
+Original SHA-256:  ac6ccf903ec0800a9bf1b5ec9aef9031008954e4a9cf1cfd632a8e8adc4ac32d
+Recovered SHA-256: ac6ccf903ec0800a9bf1b5ec9aef9031008954e4a9cf1cfd632a8e8adc4ac32d
+
+PASS: Data integrity verified
+SUCCESS: Disaster recovery completed

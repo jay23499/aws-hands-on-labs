@@ -1,0 +1,10 @@
+tests/storage.tftest.hcl... in progress
+  run "primary_storage_configuration"... pass
+  run "storage_encryption"... pass
+  run "storage_performance"... pass
+  run "snapshot_configuration"... pass
+  run "disaster_recovery_configuration"... pass
+tests/storage.tftest.hcl... tearing down
+tests/storage.tftest.hcl... pass
+
+Success! 5 passed, 0 failed.

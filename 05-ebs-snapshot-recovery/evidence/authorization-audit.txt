@@ -1,0 +1,17 @@
+AWS EBS AUTHORIZATION AUDIT
+
+Region: us-east-1
+Operation: ec2:DescribeVolumes
+Result: DENIED
+Error: UnauthorizedOperation
+
+Root Cause:
+Explicit deny in an AWS Organizations
+Service Control Policy (SCP).
+
+Alternative:
+Local Terraform mocked provider testing
+and simulated backup and recovery.
+
+No AWS permissions were modified.
+Sensitive account identifiers excluded.
