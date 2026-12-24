@@ -1,0 +1,16 @@
+LAB 06 - LOAD BALANCING SIMULATION
+=============================================
+PASS: Both servers healthy
+Request 1: Server-A - HTTP 200
+Request 2: Server-B - HTTP 200
+Request 3: Server-A - HTTP 200
+Request 4: Server-B - HTTP 200
+PASS: Round-robin distribution
+
+Simulating Server-B failure
+PASS: Failed server detected
+Request 1: Server-A - HTTP 200
+Request 2: Server-A - HTTP 200
+PASS: Healthy server failover
+
+SUCCESS: Load balancing simulation completed

@@ -1,0 +1,11 @@
+tests/scaling.tftest.hcl... in progress
+  run "network_configuration"... pass
+  run "security_configuration"... pass
+  run "load_balancer_configuration"... pass
+  run "health_check_configuration"... pass
+  run "launch_template_configuration"... pass
+  run "autoscaling_configuration"... pass
+tests/scaling.tftest.hcl... tearing down
+tests/scaling.tftest.hcl... pass
+
+Success! 6 passed, 0 failed.
