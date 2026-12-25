@@ -1,0 +1,12 @@
+tests/routing.tftest.hcl... in progress
+  run "network_configuration"... pass
+  run "security_configuration"... pass
+  run "website_configuration"... pass
+  run "load_balancer_configuration"... pass
+  run "path_based_routing"... pass
+  run "host_based_routing"... pass
+  run "dns_configuration"... pass
+tests/routing.tftest.hcl... tearing down
+tests/routing.tftest.hcl... pass
+
+Success! 7 passed, 0 failed.

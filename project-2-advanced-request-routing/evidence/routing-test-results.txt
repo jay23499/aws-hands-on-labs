@@ -1,0 +1,11 @@
+PROJECT 02 - ADVANCED REQUEST ROUTING
+==================================================
+PASS: Red path - HTTP 200
+PASS: Blue path - HTTP 200
+PASS: Red health check - HTTP 200
+PASS: Blue health check - HTTP 200
+PASS: Red host routing - HTTP 200
+PASS: Blue host routing - HTTP 200
+PASS: Unknown path - HTTP 404
+==================================================
+Results: 7/7 passed

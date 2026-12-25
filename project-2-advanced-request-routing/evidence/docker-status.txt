@@ -1,0 +1,4 @@
+NAME              IMAGE              COMMAND                  SERVICE   CREATED          STATUS          PORTS
+arr-lab-blue-1    httpd:2.4-alpine   "httpd-foreground"       blue      16 minutes ago   Up 16 minutes   80/tcp
+arr-lab-proxy-1   nginx:alpine       "/docker-entrypoint.…"   proxy     16 minutes ago   Up 16 minutes   127.0.0.1:8088->80/tcp
+arr-lab-red-1     httpd:2.4-alpine   "httpd-foreground"       red       16 minutes ago   Up 16 minutes   80/tcp

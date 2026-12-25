@@ -1,0 +1,22 @@
+services:
+  red:
+    image: httpd:2.4-alpine
+    volumes:
+      - ./website/red/index.html:/usr/local/apache2/htdocs/index.html:ro
+      - ./website/red:/usr/local/apache2/htdocs/red:ro
+
+  blue:
+    image: httpd:2.4-alpine
+    volumes:
+      - ./website/blue/index.html:/usr/local/apache2/htdocs/index.html:ro
+      - ./website/blue:/usr/local/apache2/htdocs/blue:ro
+
+  proxy:
+    image: nginx:alpine
+    ports:
+      - "127.0.0.1:8088:80"
+    volumes:
+      - ./proxy/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - red
+      - blue

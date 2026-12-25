@@ -1,0 +1,9 @@
+flowchart TD
+    U[Client] --> DNS[Optional Route 53]
+    DNS --> ALB[Application Load Balancer]
+    ALB -->|Red host or path| RED[Red Target Group]
+    ALB -->|Blue host or path| BLUE[Blue Target Group]
+    RED --> A[EC2 Red - us-east-1a]
+    BLUE --> B[EC2 Blue - us-east-1b]
+    A -. IAM role .-> S3[Private S3 Bucket]
+    B -. IAM role .-> S3
