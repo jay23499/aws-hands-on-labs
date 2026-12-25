@@ -1,0 +1,19 @@
+AWS RDS AUTHORIZATION AUDIT
+
+Date: December 25, 2026
+Region: us-east-1
+
+Operation: rds:DescribeDBInstances
+Result: AccessDenied
+
+Root Cause:
+Explicit deny in an AWS Organizations
+Service Control Policy (SCP).
+
+Resolution:
+Continue using local Terraform validation
+and mocked AWS provider testing.
+
+No live resources provisioned.
+No permissions modified.
+Sensitive identifiers excluded.

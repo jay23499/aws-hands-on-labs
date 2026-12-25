@@ -1,0 +1,11 @@
+tests/database.tftest.hcl... in progress
+  run "network_configuration"... pass
+  run "database_access"... pass
+  run "database_configuration"... pass
+  run "storage_configuration"... pass
+  run "high_availability"... pass
+  run "backup_and_recovery"... pass
+tests/database.tftest.hcl... tearing down
+tests/database.tftest.hcl... pass
+
+Success! 6 passed, 0 failed.
