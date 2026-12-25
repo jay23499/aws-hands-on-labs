@@ -1,0 +1,3 @@
+PASS: HTTP status 200
+PASS: Custom webpage content matches
+SUCCESS: Apache web server verified

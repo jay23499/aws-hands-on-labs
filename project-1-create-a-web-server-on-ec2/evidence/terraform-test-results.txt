@@ -1,0 +1,10 @@
+tests/webserver.tftest.hcl... in progress
+  run "network_configuration"... pass
+  run "security_configuration"... pass
+  run "compute_configuration"... pass
+  run "storage_and_metadata_security"... pass
+  run "user_data_configuration"... pass
+tests/webserver.tftest.hcl... tearing down
+tests/webserver.tftest.hcl... pass
+
+Success! 5 passed, 0 failed.
