@@ -1,0 +1,4 @@
+{
+  "targets": ["web-a", "web-b"],
+  "health_path": "/healthcheck.html"
+}

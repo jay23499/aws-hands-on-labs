@@ -1,0 +1,18 @@
+{
+  "health_path": "/healthcheck.hmtl",
+  "registered_targets": [
+    "web-a",
+    "web-b"
+  ],
+  "healthy_targets": [],
+  "results": [
+    {
+      "target": "web-a",
+      "health_status": 404
+    },
+    {
+      "target": "web-b",
+      "health_status": 404
+    }
+  ]
+}

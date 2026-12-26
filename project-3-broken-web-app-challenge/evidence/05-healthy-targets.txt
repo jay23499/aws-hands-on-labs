@@ -1,0 +1,21 @@
+{
+  "health_path": "/healthcheck.html",
+  "registered_targets": [
+    "web-a",
+    "web-b"
+  ],
+  "healthy_targets": [
+    "web-a",
+    "web-b"
+  ],
+  "results": [
+    {
+      "target": "web-a",
+      "health_status": 200
+    },
+    {
+      "target": "web-b",
+      "health_status": 200
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Project 03 - Broken Web App Challenge
+
+AWS authentication: PASS
+Region: us-east-1
+ELB DescribeLoadBalancers: DENIED
+Cause: Explicit AWS Organizations SCP denial.
+
+Decision: Do not deploy live AWS resources.
+Practice troubleshooting using a local simulation.

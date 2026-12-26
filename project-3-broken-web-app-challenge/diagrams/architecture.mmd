@@ -1,0 +1,12 @@
+flowchart TD
+    Client[Client Browser] --> ALB[Local ALB Simulator]
+    ALB --> A[Apache Web Server A]
+    ALB --> B[Apache Web Server B]
+    A --> HA[Healthy - HTTP 200]
+    B --> HB[Healthy - HTTP 200]
+    ALB --> TG[Target Group Configuration]
+    TG --> HC[Health Check - /healthcheck.html]
+
+    style HA fill:#166534,color:#fff
+    style HB fill:#166534,color:#fff
+    style ALB fill:#1d4ed8,color:#fff

@@ -1,0 +1,14 @@
+test_application_recovery (__main__.RecoveryTests.test_application_recovery) ... ok
+test_health_check_path (__main__.RecoveryTests.test_health_check_path) ... ok
+test_health_check_responses (__main__.RecoveryTests.test_health_check_responses) ... ok
+test_healthy_targets (__main__.RecoveryTests.test_healthy_targets) ... ok
+test_registered_targets (__main__.RecoveryTests.test_registered_targets) ... ok
+test_round_robin (__main__.RecoveryTests.test_round_robin) ... ok
+test_status_endpoint (__main__.RecoveryTests.test_status_endpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.082s
+
+OK
+
+Verified routing: web-b -> web-a -> web-b -> web-a

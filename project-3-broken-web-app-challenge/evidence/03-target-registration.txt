@@ -1,0 +1,18 @@
+{
+  "health_path": "/healthcheck.hmtl",
+  "registered_targets": [
+    "web-a",
+    "web-b"
+  ],
+  "healthy_targets": [],
+  "results": [
+    {
+      "target": "web-a",
+      "error": "[Errno -2] Name does not resolve"
+    },
+    {
+      "target": "web-b",
+      "error": "[Errno -2] Name does not resolve"
+    }
+  ]
+}

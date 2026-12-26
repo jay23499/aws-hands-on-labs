@@ -1,0 +1,5 @@
+services:
+  alb:
+    networks:
+      - frontend
+      - backend

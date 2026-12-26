@@ -1,0 +1,27 @@
+services:
+  web-a:
+    image: httpd:2.4-alpine
+    volumes:
+      - ./website/web-a:/usr/local/apache2/htdocs:ro
+    networks:
+      - backend
+
+  web-b:
+    image: httpd:2.4-alpine
+    volumes:
+      - ./website/web-b:/usr/local/apache2/htdocs:ro
+    networks:
+      - backend
+
+  alb:
+    image: python:3.12-alpine
+    command: ["python", "/opt/alb.py"]
+    volumes:
+      - ./simulator/alb.py:/opt/alb.py:ro
+      - ./runtime:/runtime:ro
+    networks:
+      - frontend
+
+networks:
+  frontend:
+  backend:
