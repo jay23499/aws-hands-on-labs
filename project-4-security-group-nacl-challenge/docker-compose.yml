@@ -1,0 +1,51 @@
+name: lab4-security
+
+x-common: &common
+  build: .
+  image: lab4-security:local
+
+services:
+  server-a:
+    <<: *common
+    environment:
+      SERVER_NAME: Server A - SGA
+    cap_add:
+      - NET_ADMIN
+    ports:
+      - "127.0.0.1:8091:80"
+    networks:
+      lab:
+        ipv4_address: 172.30.44.10
+
+  server-b:
+    <<: *common
+    environment:
+      SERVER_NAME: Server B - SGB
+    cap_add:
+      - NET_ADMIN
+    ports:
+      - "127.0.0.1:8092:80"
+    networks:
+      lab:
+        ipv4_address: 172.30.44.20
+
+  home:
+    <<: *common
+    command: ["tail", "-f", "/dev/null"]
+    networks:
+      lab:
+        ipv4_address: 172.30.44.30
+
+  external:
+    <<: *common
+    command: ["tail", "-f", "/dev/null"]
+    networks:
+      lab:
+        ipv4_address: 172.30.44.40
+
+networks:
+  lab:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.30.44.0/24

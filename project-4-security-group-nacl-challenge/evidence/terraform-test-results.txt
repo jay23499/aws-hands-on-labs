@@ -1,0 +1,10 @@
+tests/security.tftest.hcl... in progress
+  run "baseline_network"... pass
+  run "baseline_security"... pass
+  run "restrict_http_to_home"... pass
+  run "nacl_deny_precedence"... pass
+  run "final_hardened_configuration"... pass
+tests/security.tftest.hcl... tearing down
+tests/security.tftest.hcl... pass
+
+Success! 5 passed, 0 failed.

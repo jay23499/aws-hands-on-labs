@@ -1,0 +1,124 @@
+
+=================================================================
+PHASE: BASELINE
+=================================================================
+Server a: baseline configured
+-N LAB_NACL
+-A LAB_NACL -j RETURN
+-N LAB_SG
+-A LAB_SG -i lo -j ACCEPT
+-A LAB_SG -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A LAB_SG -s 172.30.44.30/32 -p tcp -m tcp --dport 22 -j ACCEPT
+-A LAB_SG -p tcp -m tcp --dport 80 -j ACCEPT
+-A LAB_SG -j DROP
+Server b: baseline configured
+-N LAB_NACL
+-A LAB_NACL -j RETURN
+-N LAB_SG
+-A LAB_SG -i lo -j ACCEPT
+-A LAB_SG -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A LAB_SG -s 172.30.44.30/32 -p tcp -m tcp --dport 22 -j ACCEPT
+-A LAB_SG -p tcp -m tcp --dport 80 -j ACCEPT
+-A LAB_SG -s 172.30.44.10/32 -p icmp -j ACCEPT
+-A LAB_SG -j DROP
+[PASS] home -> 172.30.44.10 HTTP: expected ALLOW
+[PASS] home -> 172.30.44.20 HTTP: expected ALLOW
+[PASS] external -> 172.30.44.10 HTTP: expected ALLOW
+[PASS] external -> 172.30.44.20 HTTP: expected ALLOW
+[PASS] server-b -> 172.30.44.10 HTTP: expected ALLOW
+[PASS] home -> 172.30.44.10 SSH: expected ALLOW
+[PASS] home -> 172.30.44.20 SSH: expected ALLOW
+[PASS] external -> 172.30.44.10 SSH: expected DENY
+[PASS] server-a -> 172.30.44.20 ICMP: expected ALLOW
+[PASS] server-b -> 172.30.44.10 ICMP: expected DENY
+
+=================================================================
+PHASE: RESTRICT-HOME
+=================================================================
+Server a: restrict-home configured
+-N LAB_NACL
+-A LAB_NACL -j RETURN
+-N LAB_SG
+-A LAB_SG -i lo -j ACCEPT
+-A LAB_SG -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A LAB_SG -s 172.30.44.30/32 -p tcp -m tcp --dport 22 -j ACCEPT
+-A LAB_SG -s 172.30.44.30/32 -p tcp -m tcp --dport 80 -j ACCEPT
+-A LAB_SG -j DROP
+Server b: restrict-home configured
+-N LAB_NACL
+-A LAB_NACL -j RETURN
+-N LAB_SG
+-A LAB_SG -i lo -j ACCEPT
+-A LAB_SG -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A LAB_SG -s 172.30.44.30/32 -p tcp -m tcp --dport 22 -j ACCEPT
+-A LAB_SG -p tcp -m tcp --dport 80 -j ACCEPT
+-A LAB_SG -s 172.30.44.10/32 -p icmp -j ACCEPT
+-A LAB_SG -j DROP
+[PASS] home -> 172.30.44.10 HTTP: expected ALLOW
+[PASS] external -> 172.30.44.10 HTTP: expected DENY
+[PASS] server-b -> 172.30.44.10 HTTP: expected DENY
+[PASS] external -> 172.30.44.20 HTTP: expected ALLOW
+
+=================================================================
+PHASE: DENY-HOME
+=================================================================
+Server a: deny-home configured
+-N LAB_NACL
+-A LAB_NACL -s 172.30.44.30/32 -j DROP
+-A LAB_NACL -j RETURN
+-N LAB_SG
+-A LAB_SG -i lo -j ACCEPT
+-A LAB_SG -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A LAB_SG -s 172.30.44.30/32 -p tcp -m tcp --dport 22 -j ACCEPT
+-A LAB_SG -s 172.30.44.30/32 -p tcp -m tcp --dport 80 -j ACCEPT
+-A LAB_SG -j DROP
+Server b: deny-home configured
+-N LAB_NACL
+-A LAB_NACL -j RETURN
+-N LAB_SG
+-A LAB_SG -i lo -j ACCEPT
+-A LAB_SG -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A LAB_SG -s 172.30.44.30/32 -p tcp -m tcp --dport 22 -j ACCEPT
+-A LAB_SG -p tcp -m tcp --dport 80 -j ACCEPT
+-A LAB_SG -s 172.30.44.10/32 -p icmp -j ACCEPT
+-A LAB_SG -j DROP
+[PASS] home -> 172.30.44.10 HTTP: expected DENY
+[PASS] home -> 172.30.44.20 HTTP: expected ALLOW
+[PASS] home -> 172.30.44.10 SSH: expected DENY
+[PASS] home -> 172.30.44.20 SSH: expected ALLOW
+
+=================================================================
+PHASE: FINAL
+=================================================================
+Server a: final configured
+-N LAB_NACL
+-A LAB_NACL -s 172.30.44.30/32 -j DROP
+-A LAB_NACL -j RETURN
+-N LAB_SG
+-A LAB_SG -i lo -j ACCEPT
+-A LAB_SG -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A LAB_SG -s 172.30.44.30/32 -p tcp -m tcp --dport 22 -j ACCEPT
+-A LAB_SG -s 172.30.44.30/32 -p tcp -m tcp --dport 80 -j ACCEPT
+-A LAB_SG -s 172.30.44.20/32 -p icmp -j ACCEPT
+-A LAB_SG -j DROP
+Server b: final configured
+-N LAB_NACL
+-A LAB_NACL -j RETURN
+-N LAB_SG
+-A LAB_SG -i lo -j ACCEPT
+-A LAB_SG -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A LAB_SG -s 172.30.44.30/32 -p tcp -m tcp --dport 22 -j ACCEPT
+-A LAB_SG -s 172.30.44.10/32 -p tcp -m tcp --dport 80 -j ACCEPT
+-A LAB_SG -s 172.30.44.10/32 -p icmp -j ACCEPT
+-A LAB_SG -j DROP
+[PASS] server-a -> 172.30.44.20 HTTP: expected ALLOW
+[PASS] home -> 172.30.44.20 HTTP: expected DENY
+[PASS] external -> 172.30.44.20 HTTP: expected DENY
+[PASS] server-a -> 172.30.44.20 ICMP: expected ALLOW
+[PASS] server-b -> 172.30.44.10 ICMP: expected ALLOW
+[PASS] server-b -> 172.30.44.10 HTTP: expected DENY
+[PASS] home -> 172.30.44.10 HTTP: expected DENY
+
+=================================================================
+TOTAL: 25/25 tests passed
+=================================================================

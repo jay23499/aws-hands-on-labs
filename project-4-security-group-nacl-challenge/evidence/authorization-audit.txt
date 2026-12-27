@@ -1,0 +1,6 @@
+Project: Security Group and NACL Challenge
+AWS API: ec2:DescribeVpcs
+Result: UnauthorizedOperation
+Cause: Explicit deny in Service Control Policy
+Deployment: Restricted
+Alternative: Local simulation and mocked Terraform testing
